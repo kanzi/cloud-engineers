@@ -3,7 +3,10 @@
 Build a transparent, inclusive collective of independent cloud engineering
 freelancers, incubated as a public OSS project under Kanzi pending transfer to
 an independent member-owned GitHub organisation. Admission is via reviewed public
-profile PR plus private vetting and an authorised governance decision. Never
+profile PR plus private vetting and an authorised governance decision. Request a
+LinkedIn professional profile by default, alongside optional links to GitHub,
+GitLab, personal sites or other relevant public examples, with an alternative
+private verification route where appropriate. Never
 collect sensitive evidence in Git, and do not open admission prior to legal,
 privacy and governance review.
 
