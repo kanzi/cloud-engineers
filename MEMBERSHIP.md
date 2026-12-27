@@ -6,8 +6,14 @@ the founding rules and private verification channel are approved.
 
 1. Discuss the charter and check the published eligibility criteria.
 2. Submit a PR adding a minimal public profile in `members/`: a chosen public
-   GitHub handle, relevant capability tags, optional public portfolio links,
-   and affirmation that the applicant has read the draft charter.
+   GitHub handle, relevant capability tags, a LinkedIn professional profile URL (required by
+   default), and other relevant public professional or portfolio links (GitHub,
+   GitLab, Bitbucket, Codeberg, personal sites, talks, documentation or any
+   credible platform), plus affirmation that the applicant has read the draft charter.
+   Applicants consent to public links; where LinkedIn is unavailable or unsuitable,
+   a reviewer may agree an equivalent private verification route. Do not publish
+   the reason for needing an exception. Platform activity or follower counts
+   alone do not establish competence.
 3. A designated verifier checks identity, claimed experience, references where
    appropriate, competencies, conflicts, business/insurance status and ability
    to meet security and handover obligations through a separate private channel.
